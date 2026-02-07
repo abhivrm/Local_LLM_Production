@@ -1,0 +1,28 @@
+# --- LLM / Machine Learning ---
+# Ignore large model weights (GGUF, Safetensors, Binaries)
+*.gguf
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.venv
+env/
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Local LLM Tools ---
+# If you use Ollama, LocalAI, or llama.cpp build files
+/build/
+/out/
+*.log

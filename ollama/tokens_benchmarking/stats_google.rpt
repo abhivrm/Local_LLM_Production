@@ -1,0 +1,17 @@
+
+============================================================
+GOOGLE GEMINI BENCHMARK REPORT - 2026-01-27 19:17:30
+============================================================
+SYSTEM CONTEXT:
+  OS: Darwin | Processor: arm | RAM: 16.0 GB
+
+MODEL INFO:
+  Model: gemini-2.5-flash
+  Prompt: "Compare C++ and Python for high-frequency trading systems...."
+
+PERFORMANCE METRICS:
+  Total Latency:       22.413 s
+  Estimated Tokens:    1674
+  Estimated Rate:      74.69 tokens/s
+============================================================
+

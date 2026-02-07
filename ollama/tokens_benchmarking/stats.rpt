@@ -1,0 +1,20 @@
+
+============================================================
+BENCHMARK REPORT - 2026-01-26 13:10:42
+============================================================
+SYSTEM CONTEXT:
+  OS: Darwin
+  CPU: arm
+  RAM: 16.0 GB
+
+MODEL INFO:
+  Model: llama3.1
+  Prompt: "Compare C++ and Python for high-frequency trading ..."
+
+PERFORMANCE METRICS:
+  Model Load Time:     0.089 s
+  Prompt Eval Rate:    201.02 tokens/s (21 tokens)
+  Generation Rate:     21.47 tokens/s (805 tokens)
+  Total Wall Time:     37.904 s
+============================================================
+

@@ -1,0 +1,9 @@
+Engine,Context_Size,TTFT_sec,TPS,Success
+Ollama,2000,16.0872,20.34,1
+llama.cpp,2000,2.8513,20.13,1
+Ollama,4000,20.623,19.92,1
+llama.cpp,4000,1.9949,18.7,1
+Ollama,8000,25.9659,19.82,0
+llama.cpp,8000,2.2582,17.18,1
+Ollama,16000,27.0601,19.85,0
+llama.cpp,16000,7.5072,14.46,1
