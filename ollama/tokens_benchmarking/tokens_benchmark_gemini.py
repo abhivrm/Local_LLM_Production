@@ -3,9 +3,9 @@ import platform
 import psutil
 from langchain_google_genai import ChatGoogleGenerativeAI
 
-# Set your OpenAI API key directly here instead of relying on the environment.
+# Set your LLM API key directly here instead of relying on the environment.
 # Replace the placeholder string with your actual API key.
-GOOGLE_API_KEY = "AIzaSyAZKLO5TClC6eb7c02wLYDdAos51Z7jhTA"
+GOOGLE_API_KEY = "API_KEY"
 
 def get_system_info():
     return {
